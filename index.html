@@ -23,6 +23,8 @@
   .topbar { position: sticky; top: 0; background: rgba(250,250,247,0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; z-index: 100; flex-wrap: wrap; gap: 8px; }
   .topbar a { color: var(--accent); text-decoration: none; margin-left: 14px; }
   .topbar a:hover { text-decoration: underline; }
+  .topbar .back-hub { color: var(--text-muted); margin-left: 0; margin-right: 14px; padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px; font-weight: 500; }
+  .topbar .back-hub:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
   .wrap { max-width: 920px; margin: 0 auto; padding: 40px 28px 96px; }
   h1 { color: var(--text-title); font-size: 2rem; font-weight: 700; margin: 0 0 6px; padding-bottom: 12px; border-bottom: 2px solid var(--accent); }
   h2 { color: var(--text-title); font-size: 1.5rem; font-weight: 700; margin: 44px 0 12px; padding-top: 20px; border-top: 1px solid var(--border); }
@@ -75,7 +77,10 @@
 </head>
 <body>
 <div class="topbar">
-  <span>📊 Análisis · Habi CO — Asignados 2026</span>
+  <span>
+    <a href="https://camotoya.github.io/tableros-marketing-habi/" class="back-hub">← Hub</a>
+    📊 Análisis · Habi CO — Asignados 2026
+  </span>
   <span>
     <a href="#resumen">Resumen</a>
     <a href="#cap-1">Cap. 1: Contexto</a>
